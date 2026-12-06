@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "https://trace-logos.ru/logos.json",
-  "updated": "2026-11-25",
+  "updated": "2026-12-05",
   "categories": [
     {
       "slug": "market",
@@ -225,6 +225,129 @@
     }
   ],
   "logos": [
+    {
+      "id": "market/antan",
+      "name": "Antan",
+      "categorySlug": "market",
+      "categoryName": "Маркетплейсы и ритейл",
+      "url": "https://trace-logos.ru/logos/market/antan/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/antan.svg"
+    },
+    {
+      "id": "market/demix",
+      "name": "Demix",
+      "categorySlug": "market",
+      "categoryName": "Маркетплейсы и ритейл",
+      "url": "https://trace-logos.ru/logos/market/demix/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/demix.svg"
+    },
+    {
+      "id": "market/ekonika",
+      "name": "EKONIKA",
+      "categorySlug": "market",
+      "categoryName": "Маркетплейсы и ритейл",
+      "url": "https://trace-logos.ru/logos/market/ekonika/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/ekonika.svg"
+    },
+    {
+      "id": "market/emex",
+      "name": "EMEX",
+      "categorySlug": "market",
+      "categoryName": "Маркетплейсы и ритейл",
+      "url": "https://trace-logos.ru/logos/market/emex/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/emex.svg"
+    },
+    {
+      "id": "market/facecode",
+      "name": "Face Code",
+      "categorySlug": "market",
+      "categoryName": "Маркетплейсы и ритейл",
+      "url": "https://trace-logos.ru/logos/market/facecode/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/facecode.svg"
+    },
+    {
+      "id": "market/gloria-jeans",
+      "name": "Gloria Jeans",
+      "categorySlug": "market",
+      "categoryName": "Маркетплейсы и ритейл",
+      "url": "https://trace-logos.ru/logos/market/gloria-jeans/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/gloria-jeans.svg"
+    },
+    {
+      "id": "market/gucci",
+      "name": "Gucci",
+      "categorySlug": "market",
+      "categoryName": "Маркетплейсы и ритейл",
+      "url": "https://trace-logos.ru/logos/market/gucci/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/gucci.svg"
+    },
+    {
+      "id": "market/price-ru",
+      "name": "Price.ru",
+      "categorySlug": "market",
+      "categoryName": "Маркетплейсы и ритейл",
+      "url": "https://trace-logos.ru/logos/market/price-ru/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/price-ru.svg"
+    },
+    {
+      "id": "market/puma",
+      "name": "PUMA",
+      "categorySlug": "market",
+      "categoryName": "Маркетплейсы и ритейл",
+      "url": "https://trace-logos.ru/logos/market/puma/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/puma.svg"
+    },
+    {
+      "id": "market/xsai",
+      "name": "XSAI",
+      "categorySlug": "market",
+      "categoryName": "Маркетплейсы и ритейл",
+      "url": "https://trace-logos.ru/logos/market/xsai/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/xsai.svg"
+    },
+    {
+      "id": "market/%D0%B1%D0%B0%D0%BD%D0%BA%D0%B8-%D1%80%D1%83",
+      "name": "Банки.ру",
+      "name_en": "Banki.ru",
+      "categorySlug": "market",
+      "categoryName": "Маркетплейсы и ритейл",
+      "url": "https://trace-logos.ru/logos/market/банки-ру/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/банки-ру.svg"
+    },
+    {
+      "id": "market/dixy",
+      "name": "Дикси",
+      "name_en": "Dixy",
+      "categorySlug": "market",
+      "categoryName": "Маркетплейсы и ритейл",
+      "url": "https://trace-logos.ru/logos/market/dixy/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/dixy.svg"
+    },
+    {
+      "id": "market/zoostolica",
+      "name": "ЗооСтолица",
+      "name_en": "ZooStolitsa",
+      "categorySlug": "market",
+      "categoryName": "Маркетплейсы и ритейл",
+      "url": "https://trace-logos.ru/logos/market/zoostolica/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/zoostolica-full.svg"
+    },
+    {
+      "id": "market/leonardo",
+      "name": "Леонардо",
+      "categorySlug": "market",
+      "categoryName": "Маркетплейсы и ритейл",
+      "url": "https://trace-logos.ru/logos/market/leonardo/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/leonardo.svg"
+    },
+    {
+      "id": "market/ogo1",
+      "name": "ОГО!",
+      "categorySlug": "market",
+      "categoryName": "Маркетплейсы и ритейл",
+      "url": "https://trace-logos.ru/logos/market/ogo1/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/ogo1.svg"
+    },
     {
       "id": "market/kuchenland",
       "name": "Kuchenland",
@@ -1346,6 +1469,15 @@
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/я-расту-toys.svg"
     },
     {
+      "id": "social/pikabu",
+      "name": "Пикабу",
+      "name_en": "Pikabu",
+      "categorySlug": "social",
+      "categoryName": "Мессенджеры и соцсети",
+      "url": "https://trace-logos.ru/logos/social/pikabu/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/pikabu.svg"
+    },
+    {
       "id": "social/twinby",
       "name": "Twinby",
       "categorySlug": "social",
@@ -1733,6 +1865,41 @@
       "categoryName": "Мессенджеры и соцсети",
       "url": "https://trace-logos.ru/logos/social/minds/",
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/minds.svg"
+    },
+    {
+      "id": "bank/%D1%83%D0%B7%D1%83%D0%BC-%D0%B1%D0%B0%D0%BD%D0%BA",
+      "name": "Uzum Bank",
+      "categorySlug": "bank",
+      "categoryName": "Банки",
+      "url": "https://trace-logos.ru/logos/bank/узум-банк/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/узум-банк.svg"
+    },
+    {
+      "id": "bank/bank131",
+      "name": "Банк 131",
+      "name_en": "Bank 131",
+      "categorySlug": "bank",
+      "categoryName": "Банки",
+      "url": "https://trace-logos.ru/logos/bank/bank131/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/bank131.svg"
+    },
+    {
+      "id": "bank/%D0%B1%D0%B0%D0%BD%D0%BA-%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B8",
+      "name": "Банк России",
+      "name_en": "Bank of Russia",
+      "categorySlug": "bank",
+      "categoryName": "Банки",
+      "url": "https://trace-logos.ru/logos/bank/банк-россии/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/банк-россии-full.svg"
+    },
+    {
+      "id": "bank/%D1%8D%D0%BA%D1%81%D0%BF%D0%BE%D0%B1%D0%B0%D0%BD%D0%BA",
+      "name": "Экспобанк",
+      "name_en": "Expobank",
+      "categorySlug": "bank",
+      "categoryName": "Банки",
+      "url": "https://trace-logos.ru/logos/bank/экспобанк/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/экспобанк-full.svg"
     },
     {
       "id": "bank/kicb",
@@ -2181,6 +2348,24 @@
       "categoryName": "Банки",
       "url": "https://trace-logos.ru/logos/bank/finam/",
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/финам.svg"
+    },
+    {
+      "id": "pay/%D0%B1%D0%B5%D0%BB%D0%BA%D0%B0%D1%80%D1%82",
+      "name": "Белкарт",
+      "name_en": "Belkart",
+      "categorySlug": "pay",
+      "categoryName": "Платежи и карты",
+      "url": "https://trace-logos.ru/logos/pay/белкарт/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/белкарт-full.svg"
+    },
+    {
+      "id": "pay/unistream",
+      "name": "Юнистрим",
+      "name_en": "Unistream",
+      "categorySlug": "pay",
+      "categoryName": "Платежи и карты",
+      "url": "https://trace-logos.ru/logos/pay/unistream/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/unistream.svg"
     },
     {
       "id": "pay/phantom",
@@ -2965,6 +3150,24 @@
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/кинопарк-пионер.svg"
     },
     {
+      "id": "tv/otr",
+      "name": "ОТР",
+      "name_en": "Public Television of Russia",
+      "categorySlug": "tv",
+      "categoryName": "Телеканалы",
+      "url": "https://trace-logos.ru/logos/tv/otr/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/otr.svg"
+    },
+    {
+      "id": "tv/tv-tsentr",
+      "name": "ТВ Центр",
+      "name_en": "TV Centre",
+      "categorySlug": "tv",
+      "categoryName": "Телеканалы",
+      "url": "https://trace-logos.ru/logos/tv/tv-tsentr/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/tv-tsentr.svg"
+    },
+    {
       "id": "tv/tnt",
       "name": "ТНТ",
       "name_en": "TNT",
@@ -3651,6 +3854,59 @@
       "url": "https://trace-logos.ru/logos/search/bing/",
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/placeholder.svg",
       "comingSoon": true
+    },
+    {
+      "id": "music/dw",
+      "name": "Deutsche Welle",
+      "categorySlug": "music",
+      "categoryName": "Музыка и медиа",
+      "url": "https://trace-logos.ru/logos/media/dw/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/dw.svg"
+    },
+    {
+      "id": "music/kanobu",
+      "name": "Канобу",
+      "name_en": "Kanobu",
+      "categorySlug": "music",
+      "categoryName": "Музыка и медиа",
+      "url": "https://trace-logos.ru/logos/media/kanobu/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/kanobu.svg"
+    },
+    {
+      "id": "music/mediazona",
+      "name": "Медиазона",
+      "name_en": "Mediazona",
+      "categorySlug": "music",
+      "categoryName": "Музыка и медиа",
+      "url": "https://trace-logos.ru/logos/media/mediazona/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/mediazona.svg"
+    },
+    {
+      "id": "music/ria-novosti",
+      "name": "РИА Новости",
+      "name_en": "RIA Novosti",
+      "categorySlug": "music",
+      "categoryName": "Музыка и медиа",
+      "url": "https://trace-logos.ru/logos/media/ria-novosti/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/ria-novosti-full.svg"
+    },
+    {
+      "id": "music/rosman",
+      "name": "РОСМЭН",
+      "name_en": "ROSMAN",
+      "categorySlug": "music",
+      "categoryName": "Музыка и медиа",
+      "url": "https://trace-logos.ru/logos/media/rosman/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/rosman-full.svg"
+    },
+    {
+      "id": "music/sport-express",
+      "name": "Спорт-Экспресс",
+      "name_en": "Sport-Express",
+      "categorySlug": "music",
+      "categoryName": "Музыка и медиа",
+      "url": "https://trace-logos.ru/logos/media/sport-express/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/sport-express-full.svg"
     },
     {
       "id": "music/kofi",
@@ -4604,6 +4860,14 @@
       "svgUrl": null
     },
     {
+      "id": "games/paradox-interactive",
+      "name": "Paradox Interactive",
+      "categorySlug": "games",
+      "categoryName": "Игры",
+      "url": "https://trace-logos.ru/logos/game/paradox-interactive/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/paradox-interactive.svg"
+    },
+    {
       "id": "games/grandtheftautovi",
       "name": "Grand Theft Auto VI",
       "categorySlug": "games",
@@ -5254,6 +5518,14 @@
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/substack.svg"
     },
     {
+      "id": "office/quickbooks",
+      "name": "QuickBooks",
+      "categorySlug": "office",
+      "categoryName": "Офис и документы",
+      "url": "https://trace-logos.ru/logos/office/quickbooks/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/quickbooks.svg"
+    },
+    {
       "id": "office/gamma",
       "name": "Gamma",
       "categorySlug": "office",
@@ -5657,6 +5929,94 @@
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/nuclino.svg"
     },
     {
+      "id": "food/33pingvina",
+      "name": "33 пингвина",
+      "name_en": "33 Penguins",
+      "categorySlug": "food",
+      "categoryName": "Еда и рестораны",
+      "url": "https://trace-logos.ru/logos/food/33pingvina/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/33pingvina.svg"
+    },
+    {
+      "id": "food/foodband",
+      "name": "FoodBand",
+      "categorySlug": "food",
+      "categoryName": "Еда и рестораны",
+      "url": "https://trace-logos.ru/logos/food/foodband/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/foodband.svg"
+    },
+    {
+      "id": "food/karavaevi",
+      "name": "Братья Караваевы",
+      "name_en": "Karavayev Brothers",
+      "categorySlug": "food",
+      "categoryName": "Еда и рестораны",
+      "url": "https://trace-logos.ru/logos/food/karavaevi/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/karavaevi.svg"
+    },
+    {
+      "id": "food/stars-coffee",
+      "name": "Stars Coffee",
+      "categorySlug": "food",
+      "categoryName": "Еда и рестораны",
+      "url": "https://trace-logos.ru/logos/food/stars-coffee/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/stars-coffee.svg"
+    },
+    {
+      "id": "food/zdraste",
+      "name": "Здрасте",
+      "name_en": "Zdraste",
+      "categorySlug": "food",
+      "categoryName": "Еда и рестораны",
+      "url": "https://trace-logos.ru/logos/food/zdraste/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/zdraste.svg"
+    },
+    {
+      "id": "food/leovit",
+      "name": "ЛЕОВИТ",
+      "name_en": "LEOVIT",
+      "categorySlug": "food",
+      "categoryName": "Еда и рестораны",
+      "url": "https://trace-logos.ru/logos/food/leovit/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/leovit.svg"
+    },
+    {
+      "id": "food/pizza-fabrika",
+      "name": "ПиццаФабрика",
+      "name_en": "PizzaFabrika",
+      "categorySlug": "food",
+      "categoryName": "Еда и рестораны",
+      "url": "https://trace-logos.ru/logos/food/pizza-fabrika/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/pizza-fabrika.svg"
+    },
+    {
+      "id": "food/sady-pridonya",
+      "name": "Сады Придонья",
+      "name_en": "Sady Pridonya",
+      "categorySlug": "food",
+      "categoryName": "Еда и рестораны",
+      "url": "https://trace-logos.ru/logos/food/sady-pridonya/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/sady-pridonya.svg"
+    },
+    {
+      "id": "food/sushiwok",
+      "name": "Суши Wok",
+      "name_en": "Sushi Wok",
+      "categorySlug": "food",
+      "categoryName": "Еда и рестораны",
+      "url": "https://trace-logos.ru/logos/food/sushiwok/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/sushiwok.svg"
+    },
+    {
+      "id": "food/tanuki",
+      "name": "Тануки",
+      "name_en": "Tanuki",
+      "categorySlug": "food",
+      "categoryName": "Еда и рестораны",
+      "url": "https://trace-logos.ru/logos/food/tanuki/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/tanuki-full.svg"
+    },
+    {
       "id": "food/skuratovcoffee",
       "name": "Skuratov Coffee",
       "categorySlug": "food",
@@ -5898,11 +6258,11 @@
     },
     {
       "id": "food/onepricecoffee",
-      "name": "One Price Coffee",
+      "name": "One Plus Coffee",
       "categorySlug": "food",
       "categoryName": "Еда и рестораны",
       "url": "https://trace-logos.ru/logos/food/onepricecoffee/",
-      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/one-price-coffee.svg"
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/one-plus-coffee.svg"
     },
     {
       "id": "food/abraudyurso",
@@ -6075,10 +6435,11 @@
     {
       "id": "food/maysky",
       "name": "Майский",
+      "name_en": "Maisky",
       "categorySlug": "food",
       "categoryName": "Еда и рестораны",
       "url": "https://trace-logos.ru/logos/food/maysky/",
-      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/майский.svg"
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/maisky.svg"
     },
     {
       "id": "food/nmgk",
@@ -6291,6 +6652,50 @@
       "categoryName": "Документы и ЭДО",
       "url": "https://trace-logos.ru/logos/docs/directum/",
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/directum.svg"
+    },
+    {
+      "id": "delivery/sasco",
+      "name": "SASCO",
+      "categorySlug": "delivery",
+      "categoryName": "Доставка и такси",
+      "url": "https://trace-logos.ru/logos/delivery/sasco/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/sasco.svg"
+    },
+    {
+      "id": "delivery/vozovoz",
+      "name": "Возовоз",
+      "name_en": "Vozovoz",
+      "categorySlug": "delivery",
+      "categoryName": "Доставка и такси",
+      "url": "https://trace-logos.ru/logos/delivery/vozovoz/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/vozovoz.svg"
+    },
+    {
+      "id": "delivery/severtrans",
+      "name": "Севертранс",
+      "name_en": "Severtrans",
+      "categorySlug": "delivery",
+      "categoryName": "Доставка и такси",
+      "url": "https://trace-logos.ru/logos/delivery/severtrans/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/severtrans.svg"
+    },
+    {
+      "id": "delivery/monopoly-online",
+      "name": "ТК Монополия",
+      "name_en": "Monopoly Logistics",
+      "categorySlug": "delivery",
+      "categoryName": "Доставка и такси",
+      "url": "https://trace-logos.ru/logos/delivery/monopoly-online/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/monopoly-online.svg"
+    },
+    {
+      "id": "delivery/airtranss",
+      "name": "ЭйрТрансс",
+      "name_en": "Airtranss",
+      "categorySlug": "delivery",
+      "categoryName": "Доставка и такси",
+      "url": "https://trace-logos.ru/logos/delivery/airtranss/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/airtranss.svg"
     },
     {
       "id": "delivery/grab",
@@ -6881,6 +7286,68 @@
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/laytboks.svg"
     },
     {
+      "id": "education/englishdom",
+      "name": "EnglishDom",
+      "categorySlug": "education",
+      "categoryName": "Образование",
+      "url": "https://trace-logos.ru/logos/education/englishdom/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/englishdom.svg"
+    },
+    {
+      "id": "education/rea",
+      "name": "РЭУ им. Г. В. Плеханова",
+      "name_en": "Plekhanov Russian University of Economics",
+      "categorySlug": "education",
+      "categoryName": "Образование",
+      "url": "https://trace-logos.ru/logos/education/rea/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/rea.svg"
+    },
+    {
+      "id": "education/sstu",
+      "name": "СамГТУ",
+      "name_en": "Samara State Technical University",
+      "categorySlug": "education",
+      "categoryName": "Образование",
+      "url": "https://trace-logos.ru/logos/education/sstu/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/sstu.svg"
+    },
+    {
+      "id": "education/spbu",
+      "name": "СПбГУ",
+      "name_en": "St Petersburg University",
+      "categorySlug": "education",
+      "categoryName": "Образование",
+      "url": "https://trace-logos.ru/logos/education/spbu/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/spbu.svg"
+    },
+    {
+      "id": "education/sferum",
+      "name": "Сферум",
+      "name_en": "Sferum",
+      "categorySlug": "education",
+      "categoryName": "Образование",
+      "url": "https://trace-logos.ru/logos/education/sferum/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/sferum.svg"
+    },
+    {
+      "id": "education/urfu",
+      "name": "УрФУ",
+      "name_en": "Ural Federal University",
+      "categorySlug": "education",
+      "categoryName": "Образование",
+      "url": "https://trace-logos.ru/logos/education/urfu/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/urfu-full.svg"
+    },
+    {
+      "id": "education/hexlet",
+      "name": "Хекслет",
+      "name_en": "Hexlet",
+      "categorySlug": "education",
+      "categoryName": "Образование",
+      "url": "https://trace-logos.ru/logos/education/hexlet/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/hexlet.svg"
+    },
+    {
       "id": "education/kobo",
       "name": "Kobo",
       "categorySlug": "education",
@@ -7226,6 +7693,76 @@
       "categoryName": "Образование",
       "url": "https://trace-logos.ru/logos/education/mif/",
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/миф.svg"
+    },
+    {
+      "id": "b2b/basf",
+      "name": "BASF",
+      "categorySlug": "b2b",
+      "categoryName": "B2B и корпоративные сервисы",
+      "url": "https://trace-logos.ru/logos/b2b/basf/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/basf-full.svg"
+    },
+    {
+      "id": "b2b/akbars-capital",
+      "name": "Ак Барс Капитал",
+      "name_en": "Ak Bars Capital",
+      "categorySlug": "b2b",
+      "categoryName": "B2B и корпоративные сервисы",
+      "url": "https://trace-logos.ru/logos/b2b/akbars-capital/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/akbars-capital.svg"
+    },
+    {
+      "id": "b2b/eurochem",
+      "name": "ЕвроХим",
+      "name_en": "EuroChem",
+      "categorySlug": "b2b",
+      "categoryName": "B2B и корпоративные сервисы",
+      "url": "https://trace-logos.ru/logos/b2b/eurochem/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/eurochem.svg"
+    },
+    {
+      "id": "b2b/zvonok",
+      "name": "Звонок",
+      "name_en": "Zvonok",
+      "categorySlug": "b2b",
+      "categoryName": "B2B и корпоративные сервисы",
+      "url": "https://trace-logos.ru/logos/b2b/zvonok/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/zvonok.svg"
+    },
+    {
+      "id": "b2b/luis",
+      "name": "LUIS+",
+      "categorySlug": "b2b",
+      "categoryName": "B2B и корпоративные сервисы",
+      "url": "https://trace-logos.ru/logos/b2b/luis/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/luis.svg"
+    },
+    {
+      "id": "b2b/blagosostoyanie",
+      "name": "НПФ Благосостояние",
+      "name_en": "Blagosostoyanie Pension Fund",
+      "categorySlug": "b2b",
+      "categoryName": "B2B и корпоративные сервисы",
+      "url": "https://trace-logos.ru/logos/b2b/blagosostoyanie/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/blagosostoyanie.svg"
+    },
+    {
+      "id": "b2b/npf-buduschee",
+      "name": "НПФ Будущее",
+      "name_en": "Budushchee Pension Fund",
+      "categorySlug": "b2b",
+      "categoryName": "B2B и корпоративные сервисы",
+      "url": "https://trace-logos.ru/logos/b2b/npf-buduschee/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/npf-buduschee.svg"
+    },
+    {
+      "id": "b2b/sibagro",
+      "name": "Сибагро",
+      "name_en": "Sibagro",
+      "categorySlug": "b2b",
+      "categoryName": "B2B и корпоративные сервисы",
+      "url": "https://trace-logos.ru/logos/b2b/sibagro/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/sibagro.svg"
     },
     {
       "id": "b2b/syngenta",
@@ -8435,6 +8972,22 @@
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/moneza.svg"
     },
     {
+      "id": "ads/mailchimp",
+      "name": "Mailchimp",
+      "categorySlug": "ads",
+      "categoryName": "Реклама и аналитика",
+      "url": "https://trace-logos.ru/logos/ads/mailchimp/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/mailchimp.svg"
+    },
+    {
+      "id": "ads/ringostat",
+      "name": "Ringostat",
+      "categorySlug": "ads",
+      "categoryName": "Реклама и аналитика",
+      "url": "https://trace-logos.ru/logos/ads/ringostat/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/ringostat.svg"
+    },
+    {
       "id": "ads/visiology",
       "name": "Visiology",
       "categorySlug": "ads",
@@ -8686,6 +9239,46 @@
       "categoryName": "Реклама и аналитика",
       "url": "https://trace-logos.ru/logos/ads/sendpulse/",
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/sendpulse.svg"
+    },
+    {
+      "id": "travel/air-india",
+      "name": "Air India",
+      "categorySlug": "travel",
+      "categoryName": "Путешествия",
+      "url": "https://trace-logos.ru/logos/travel/air-india/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/air-india.svg"
+    },
+    {
+      "id": "travel/avianca",
+      "name": "Avianca",
+      "categorySlug": "travel",
+      "categoryName": "Путешествия",
+      "url": "https://trace-logos.ru/logos/travel/avianca/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/avianca.svg"
+    },
+    {
+      "id": "travel/copa-airlines",
+      "name": "Copa Airlines",
+      "categorySlug": "travel",
+      "categoryName": "Путешествия",
+      "url": "https://trace-logos.ru/logos/travel/copa-airlines/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/copa-airlines.svg"
+    },
+    {
+      "id": "travel/emirates",
+      "name": "Emirates",
+      "categorySlug": "travel",
+      "categoryName": "Путешествия",
+      "url": "https://trace-logos.ru/logos/travel/emirates/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/emirates-full.svg"
+    },
+    {
+      "id": "travel/qatar-airways",
+      "name": "Qatar Airways",
+      "categorySlug": "travel",
+      "categoryName": "Путешествия",
+      "url": "https://trace-logos.ru/logos/travel/qatar-airways/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/qatar-airways.svg"
     },
     {
       "id": "travel/sutochnoru",
@@ -9700,6 +10293,14 @@
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/сатирикон.svg"
     },
     {
+      "id": "cloud/ovh",
+      "name": "OVHcloud",
+      "categorySlug": "cloud",
+      "categoryName": "Облака и хранилища",
+      "url": "https://trace-logos.ru/logos/cloud/ovh/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/ovh-full.svg"
+    },
+    {
       "id": "cloud/terabox",
       "name": "TeraBox",
       "categorySlug": "cloud",
@@ -10399,6 +11000,22 @@
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/bi-zone.svg"
     },
     {
+      "id": "developers/mr-group",
+      "name": "MR Group",
+      "categorySlug": "developers",
+      "categoryName": "Девелоперы и недвижимость",
+      "url": "https://trace-logos.ru/logos/developers/mr-group/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/mr-group.svg"
+    },
+    {
+      "id": "developers/krost",
+      "name": "КРОСТ",
+      "categorySlug": "developers",
+      "categoryName": "Девелоперы и недвижимость",
+      "url": "https://trace-logos.ru/logos/developers/krost/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/krost.svg"
+    },
+    {
       "id": "developers/domrf",
       "name": "ДОМ.РФ",
       "name_en": "DOM.RF",
@@ -10672,6 +11289,32 @@
       "categoryName": "Отзывы и справочники",
       "url": "https://trace-logos.ru/logos/reviews/pravoru/",
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/pravo-ru.svg"
+    },
+    {
+      "id": "telecom/bt",
+      "name": "BT Group",
+      "categorySlug": "telecom",
+      "categoryName": "Связь и интернет",
+      "url": "https://trace-logos.ru/logos/telecom/bt/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/bt.svg"
+    },
+    {
+      "id": "telecom/rscc",
+      "name": "Космическая связь",
+      "name_en": "Russian Satellite Communications Company",
+      "categorySlug": "telecom",
+      "categoryName": "Связь и интернет",
+      "url": "https://trace-logos.ru/logos/telecom/rscc/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/rscc-full.svg"
+    },
+    {
+      "id": "telecom/tattelecom",
+      "name": "Летай",
+      "name_en": "Letai",
+      "categorySlug": "telecom",
+      "categoryName": "Связь и интернет",
+      "url": "https://trace-logos.ru/logos/telecom/tattelecom/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/tattelecom.svg"
     },
     {
       "id": "telecom/applephone",
@@ -11504,6 +12147,14 @@
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/new-relic.svg"
     },
     {
+      "id": "game-platforms/playstation",
+      "name": "PlayStation",
+      "categorySlug": "game-platforms",
+      "categoryName": "Игровые платформы",
+      "url": "https://trace-logos.ru/logos/game-platforms/playstation/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/playstation-full.svg"
+    },
+    {
       "id": "game-platforms/itchio",
       "name": "itch.io",
       "categorySlug": "game-platforms",
@@ -11583,6 +12234,14 @@
       "categoryName": "Игровые платформы",
       "url": "https://trace-logos.ru/logos/game-platforms/epicgames/",
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/epic-games-full.svg"
+    },
+    {
+      "id": "web/godaddy",
+      "name": "GoDaddy",
+      "categorySlug": "web",
+      "categoryName": "Сайты и CMS",
+      "url": "https://trace-logos.ru/logos/design/godaddy/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/godaddy.svg"
     },
     {
       "id": "web/readyscript",
@@ -11933,6 +12592,50 @@
       "categoryName": "Видеозвонки",
       "url": "https://trace-logos.ru/logos/videocall/voximplant/",
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/voximplant.svg"
+    },
+    {
+      "id": "health/vetcity",
+      "name": "ВетСити",
+      "categorySlug": "health",
+      "categoryName": "Здоровье",
+      "url": "https://trace-logos.ru/logos/health/vetcity/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/vetcity.svg"
+    },
+    {
+      "id": "health/emc",
+      "name": "Европейский медицинский центр (EMC)",
+      "name_en": "European Medical Center (EMC)",
+      "categorySlug": "health",
+      "categoryName": "Здоровье",
+      "url": "https://trace-logos.ru/logos/health/emc/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/emc.svg"
+    },
+    {
+      "id": "health/ekaterininskaya",
+      "name": "Клиника Екатерининская",
+      "name_en": "Ekaterininskaya Clinic",
+      "categorySlug": "health",
+      "categoryName": "Здоровье",
+      "url": "https://trace-logos.ru/logos/health/ekaterininskaya/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/ekaterininskaya.svg"
+    },
+    {
+      "id": "health/ozerki",
+      "name": "Озёрки",
+      "name_en": "Ozerki",
+      "categorySlug": "health",
+      "categoryName": "Здоровье",
+      "url": "https://trace-logos.ru/logos/health/ozerki/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/ozerki.svg"
+    },
+    {
+      "id": "health/superapteka",
+      "name": "СуперАптека",
+      "name_en": "SuperApteka",
+      "categorySlug": "health",
+      "categoryName": "Здоровье",
+      "url": "https://trace-logos.ru/logos/health/superapteka/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/superapteka.svg"
     },
     {
       "id": "health/biorepair",
@@ -12812,6 +13515,24 @@
       "categoryName": "Работа и HR",
       "url": "https://trace-logos.ru/logos/hr/bamboo/",
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/bamboo.svg"
+    },
+    {
+      "id": "car/kamaz",
+      "name": "КАМАЗ",
+      "name_en": "KAMAZ",
+      "categorySlug": "car",
+      "categoryName": "Автомобили",
+      "url": "https://trace-logos.ru/logos/car/kamaz/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/kamaz.svg"
+    },
+    {
+      "id": "car/nefaz",
+      "name": "НЕФАЗ",
+      "name_en": "NEFAZ",
+      "categorySlug": "car",
+      "categoryName": "Автомобили",
+      "url": "https://trace-logos.ru/logos/car/nefaz/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/nefaz-full.svg"
     },
     {
       "id": "car/nordman",
