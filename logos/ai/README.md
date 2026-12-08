@@ -6,8 +6,8 @@
 
 <table>
 <tr>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/ai/gigachat/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/ai/gigachat.svg" width="96" alt="GigaChat"><br><sub>GigaChat</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/ai/alice/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/ai/alice.svg" width="96" alt="Яндекс Алиса"><br><sub>Яндекс Алиса</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/ai/gigachat/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/ai/gigachat.svg" width="96" alt="GigaChat"><br><sub>GigaChat</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/ai/marusia/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/ai/marusia.svg" width="96" alt="Маруся"><br><sub>Маруся</sub></a></td>
 </tr>
 </table>

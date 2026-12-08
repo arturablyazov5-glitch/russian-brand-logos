@@ -6,8 +6,8 @@
 
 <table>
 <tr>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/social/max/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/social/max.svg" width="96" alt="Max"><br><sub>Max</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/social/vk/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/social/vk.svg" width="96" alt="ВКонтакте"><br><sub>ВКонтакте</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/social/max/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/social/max.svg" width="96" alt="Max"><br><sub>Max</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/social/odnoklassniki/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/social/odnoklassniki.svg" width="96" alt="Одноклассники"><br><sub>Одноклассники</sub></a></td>
 </tr>
 </table>

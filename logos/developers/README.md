@@ -6,11 +6,11 @@
 
 <table>
 <tr>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/domrf/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/developers/domrf.svg" width="96" alt="ДОМ.РФ"><br><sub>ДОМ.РФ</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/brusnika/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/developers/brusnika.svg" width="96" alt="Брусника"><br><sub>Брусника</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/glorax/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/developers/glorax.svg" width="96" alt="GloraX"><br><sub>GloraX</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/donstroy/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/developers/donstroy.svg" width="96" alt="Донстрой"><br><sub>Донстрой</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/cian/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/developers/cian.svg" width="96" alt="ЦИАН"><br><sub>ЦИАН</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/yandexrealty/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/developers/yandexrealty.svg" width="96" alt="Яндекс Недвижимость"><br><sub>Яндекс Недвижимость</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/domrf/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/developers/domrf.svg" width="96" alt="ДОМ.РФ"><br><sub>ДОМ.РФ</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/brusnika/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/developers/brusnika.svg" width="96" alt="Брусника"><br><sub>Брусника</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/donstroy/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/developers/donstroy.svg" width="96" alt="Донстрой"><br><sub>Донстрой</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/glorax/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/developers/glorax.svg" width="96" alt="GloraX"><br><sub>GloraX</sub></a></td>
 </tr>
 </table>

@@ -20,7 +20,7 @@ Files live at `logos/<category>/<slug>.svg`; the path matches the brand's catalo
 
 ### What the full catalog has
 
-The [catalog](https://trace-logos.ru/logos/?utm_source=github&utm_medium=repository&utm_campaign=russian-brand-logos) has 1592 logos in 44 categories, including international brands. On top of the SVG files kept here it offers:
+The [catalog](https://trace-logos.ru/logos/?utm_source=github&utm_medium=repository&utm_campaign=russian-brand-logos) has 2066 logos in 45 categories, including international brands. On top of the SVG files kept here it offers:
 
 - PNG files alongside SVG;
 - logo variants: horizontal lockups, English lettering, earlier versions;
@@ -74,7 +74,7 @@ This is an independent library, not affiliated with or endorsed by the brand own
 
 ### Что есть в полном каталоге
 
-В [каталоге](https://trace-logos.ru/logos/?utm_source=github&utm_medium=repository&utm_campaign=russian-brand-logos) 1592 логотипа в 44 категориях, включая международные бренды. Помимо SVG, которые лежат здесь, там есть:
+В [каталоге](https://trace-logos.ru/logos/?utm_source=github&utm_medium=repository&utm_campaign=russian-brand-logos) 2066 логотипов в 45 категориях, включая международные бренды. Помимо SVG, которые лежат здесь, там есть:
 
 - PNG‑файлы рядом с SVG;
 - варианты логотипа: горизонтальные, с латиницей, прежние версии;
@@ -131,20 +131,20 @@ The first 12 logos of each category · Первые 12 логотипов каж
 
 <table>
 <tr>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/market/ozon/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/ozon.svg" width="96" alt="Ozon"><br><sub>Ozon</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/market/krasnoeibeloe/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/krasnoeibeloe.svg" width="96" alt="Красное&amp;Белое"><br><sub>Красное&amp;Белое</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/market/wildberries/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/wildberries.svg" width="96" alt="Wildberries"><br><sub>Wildberries</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/market/yandexmarket/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/yandexmarket.svg" width="96" alt="Яндекс Маркет"><br><sub>Яндекс Маркет</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/market/ozon/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/ozon.svg" width="96" alt="Ozon"><br><sub>Ozon</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/market/avito/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/avito.svg" width="96" alt="Авито"><br><sub>Авито</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/market/goldenapple/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/goldenapple.svg" width="96" alt="Золотое яблоко"><br><sub>Золотое яблоко</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/market/yandexmarket/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/yandexmarket.svg" width="96" alt="Яндекс Маркет"><br><sub>Яндекс Маркет</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/market/pyaterochka/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/pyaterochka.svg" width="96" alt="Пятёрочка"><br><sub>Пятёрочка</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/market/magnit/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/magnit.svg" width="96" alt="Магнит"><br><sub>Магнит</sub></a></td>
 </tr>
 <tr>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/market/goldenapple/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/goldenapple.svg" width="96" alt="Золотое яблоко"><br><sub>Золотое яблоко</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/market/dns/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/dns.svg" width="96" alt="DNS"><br><sub>DNS</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/market/pyaterochka/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/pyaterochka.svg" width="96" alt="Пятёрочка"><br><sub>Пятёрочка</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/market/mvideo/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/mvideo.svg" width="96" alt="М.Видео"><br><sub>М.Видео</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/market/sportmaster/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/sportmaster.svg" width="96" alt="Спортмастер"><br><sub>Спортмастер</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/market/letual/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/letual.svg" width="96" alt="Л'Этуаль"><br><sub>Л'Этуаль</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/market/auto-ru/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/auto-ru.svg" width="96" alt="Авто ру"><br><sub>Авто ру</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/market/vkusvill/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/vkusvill.svg" width="96" alt="ВкусВилл"><br><sub>ВкусВилл</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/market/perekrestok/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/market/perekrestok.svg" width="96" alt="Перекрёсток"><br><sub>Перекрёсток</sub></a></td>
 </tr>
 </table>
 
@@ -155,8 +155,8 @@ The first 12 logos of each category · Первые 12 логотипов каж
 
 <table>
 <tr>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/social/max/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/social/max.svg" width="96" alt="Max"><br><sub>Max</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/social/vk/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/social/vk.svg" width="96" alt="ВКонтакте"><br><sub>ВКонтакте</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/social/max/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/social/max.svg" width="96" alt="Max"><br><sub>Max</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/social/odnoklassniki/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/social/odnoklassniki.svg" width="96" alt="Одноклассники"><br><sub>Одноклассники</sub></a></td>
 </tr>
 </table>
@@ -168,20 +168,20 @@ The first 12 logos of each category · Первые 12 логотипов каж
 
 <table>
 <tr>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/domrfbank/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/domrfbank.svg" width="96" alt="Банк ДОМ.РФ"><br><sub>Банк ДОМ.РФ</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/sber/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/sber.svg" width="96" alt="Сбер"><br><sub>Сбер</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/tbank/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/tbank.svg" width="96" alt="Т-Банк"><br><sub>Т-Банк</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/mts/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/mts.svg" width="96" alt="МТС Банк"><br><sub>МТС Банк</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/alfa/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/alfa.svg" width="96" alt="Альфа Банк"><br><sub>Альфа Банк</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/vtb/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/vtb.svg" width="96" alt="ВТБ"><br><sub>ВТБ</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/ozonbank/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/ozonbank.svg" width="96" alt="Ozon Банк"><br><sub>Ozon Банк</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/sovkom/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/sovkom.svg" width="96" alt="Совкомбанк"><br><sub>Совкомбанк</sub></a></td>
 </tr>
 <tr>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/rshb/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/rshb.svg" width="96" alt="Россельхозбанк"><br><sub>Россельхозбанк</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/psb/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/psb.svg" width="96" alt="ПСБ"><br><sub>ПСБ</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/mts/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/mts.svg" width="96" alt="МТС Банк"><br><sub>МТС Банк</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/tochka/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/tochka.svg" width="96" alt="Точка Банк"><br><sub>Точка Банк</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/otkritie/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/otkritie.svg" width="96" alt="Открытие"><br><sub>Открытие</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/uralsib/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/uralsib.svg" width="96" alt="УралСиб"><br><sub>УралСиб</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/sovkom/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/sovkom.svg" width="96" alt="Совкомбанк"><br><sub>Совкомбанк</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/ozonbank/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/ozonbank.svg" width="96" alt="Ozon Банк"><br><sub>Ozon Банк</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/renaissance/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/renaissance.svg" width="96" alt="Ренессанс"><br><sub>Ренессанс</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/bank/loko/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/bank/loko.svg" width="96" alt="Локо Банк"><br><sub>Локо Банк</sub></a></td>
 </tr>
 </table>
 
@@ -193,11 +193,11 @@ The first 12 logos of each category · Первые 12 логотипов каж
 <table>
 <tr>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/sbp/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/pay/sbp.svg" width="96" alt="СБП"><br><sub>СБП</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/digitalruble/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/pay/digitalruble.svg" width="96" alt="Цифровой рубль"><br><sub>Цифровой рубль</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/mir/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/pay/mir.svg" width="96" alt="Мир Pay"><br><sub>Мир Pay</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/yumoney/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/pay/yumoney.svg" width="96" alt="ЮMoney"><br><sub>ЮMoney</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/yukassa/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/pay/yukassa.svg" width="96" alt="ЮКасса"><br><sub>ЮКасса</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/qiwi/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/pay/qiwi.svg" width="96" alt="QIWI"><br><sub>QIWI</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/digitalruble/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/pay/digitalruble.svg" width="96" alt="Цифровой рубль"><br><sub>Цифровой рубль</sub></a></td>
 </tr>
 </table>
 
@@ -208,15 +208,15 @@ The first 12 logos of each category · Первые 12 логотипов каж
 
 <table>
 <tr>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/media/kinopoisk/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/video/kinopoisk.svg" width="96" alt="Кинопоиск"><br><sub>Кинопоиск</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/media/vkvideo/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/video/vkvideo.svg" width="96" alt="VK Видео"><br><sub>VK Видео</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/media/rutube/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/video/rutube.svg" width="96" alt="Rutube"><br><sub>Rutube</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/media/kinopoisk/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/video/kinopoisk.svg" width="96" alt="Кинопоиск"><br><sub>Кинопоиск</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/media/vkplay/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/video/vkplay.svg" width="96" alt="VK Play"><br><sub>VK Play</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/media/kion/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/video/kion.svg" width="96" alt="КИОН"><br><sub>КИОН</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/media/okko/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/video/okko.svg" width="96" alt="Okko"><br><sub>Okko</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/media/wink/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/video/wink.svg" width="96" alt="WINK"><br><sub>WINK</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/media/kion/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/video/kion.svg" width="96" alt="КИОН"><br><sub>КИОН</sub></a></td>
 </tr>
 <tr>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/media/wink/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/video/wink.svg" width="96" alt="WINK"><br><sub>WINK</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/media/vkplay/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/video/vkplay.svg" width="96" alt="VK Play"><br><sub>VK Play</sub></a></td>
 </tr>
 </table>
 
@@ -229,10 +229,10 @@ The first 12 logos of each category · Первые 12 логотипов каж
 <tr>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/tv/tnt/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/tv/tnt.svg" width="96" alt="ТНТ"><br><sub>ТНТ</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/tv/sts/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/tv/sts.svg" width="96" alt="СТС"><br><sub>СТС</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/tv/rentv/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/tv/rentv.svg" width="96" alt="РЕН ТВ"><br><sub>РЕН ТВ</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/tv/ntv/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/tv/ntv.svg" width="96" alt="НТВ"><br><sub>НТВ</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/tv/2x2/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/tv/2x2.svg" width="96" alt="2x2"><br><sub>2x2</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/tv/rentv/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/tv/rentv.svg" width="96" alt="РЕН ТВ"><br><sub>РЕН ТВ</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/tv/karusel/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/tv/karusel.svg" width="96" alt="Карусель"><br><sub>Карусель</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/tv/2x2/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/tv/2x2.svg" width="96" alt="2x2"><br><sub>2x2</sub></a></td>
 </tr>
 </table>
 
@@ -243,8 +243,8 @@ The first 12 logos of each category · Первые 12 логотипов каж
 
 <table>
 <tr>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/ai/gigachat/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/ai/gigachat.svg" width="96" alt="GigaChat"><br><sub>GigaChat</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/ai/alice/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/ai/alice.svg" width="96" alt="Яндекс Алиса"><br><sub>Яндекс Алиса</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/ai/gigachat/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/ai/gigachat.svg" width="96" alt="GigaChat"><br><sub>GigaChat</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/ai/marusia/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/ai/marusia.svg" width="96" alt="Маруся"><br><sub>Маруся</sub></a></td>
 </tr>
 </table>
@@ -304,11 +304,11 @@ The first 12 logos of each category · Первые 12 логотипов каж
 
 <table>
 <tr>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/food/yandexfood/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/food/yandexfood.svg" width="96" alt="Яндекс Еда"><br><sub>Яндекс Еда</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/food/yandexlavka/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/food/yandexlavka.svg" width="96" alt="Яндекс Лавка"><br><sub>Яндекс Лавка</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/food/vkusnoitocka/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/food/vkusnoitocka.svg" width="96" alt="Вкусно и точка"><br><sub>Вкусно и точка</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/food/yandexfood/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/food/yandexfood.svg" width="96" alt="Яндекс Еда"><br><sub>Яндекс Еда</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/food/dodopizza/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/food/dodopizza.svg" width="96" alt="Додо Пицца"><br><sub>Додо Пицца</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/food/rostics/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/food/rostics.svg" width="96" alt="Rostic's"><br><sub>Rostic's</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/food/yandexlavka/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/food/yandexlavka.svg" width="96" alt="Яндекс Лавка"><br><sub>Яндекс Лавка</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/food/yobidoyobi/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/food/yobidoyobi.svg" width="96" alt="Ёбидоёби"><br><sub>Ёбидоёби</sub></a></td>
 </tr>
 </table>
@@ -331,12 +331,12 @@ The first 12 logos of each category · Первые 12 логотипов каж
 
 <table>
 <tr>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/delivery/yandextaxi/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/delivery/yandextaxi.svg" width="96" alt="Яндекс Такси"><br><sub>Яндекс Такси</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/delivery/yandexdrive/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/delivery/yandexdrive.svg" width="96" alt="Яндекс Драйв"><br><sub>Яндекс Драйв</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/delivery/delimobil/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/delivery/delimobil.svg" width="96" alt="Делимобиль"><br><sub>Делимобиль</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/delivery/drivee/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/delivery/drivee.svg" width="96" alt="Drivee"><br><sub>Drivee</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/delivery/russianpost/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/delivery/russianpost.svg" width="96" alt="Почта России"><br><sub>Почта России</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/delivery/sdek/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/delivery/sdek.svg" width="96" alt="СДЭК"><br><sub>СДЭК</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/delivery/russianpost/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/delivery/russianpost.svg" width="96" alt="Почта России"><br><sub>Почта России</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/delivery/yandextaxi/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/delivery/yandextaxi.svg" width="96" alt="Яндекс Такси"><br><sub>Яндекс Такси</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/delivery/delimobil/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/delivery/delimobil.svg" width="96" alt="Делимобиль"><br><sub>Делимобиль</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/delivery/yandexdrive/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/delivery/yandexdrive.svg" width="96" alt="Яндекс Драйв"><br><sub>Яндекс Драйв</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/delivery/drivee/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/delivery/drivee.svg" width="96" alt="Drivee"><br><sub>Drivee</sub></a></td>
 </tr>
 </table>
 
@@ -359,8 +359,8 @@ The first 12 logos of each category · Первые 12 логотипов каж
 <table>
 <tr>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/crm/1c/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/crm/1c.svg" width="96" alt="1С"><br><sub>1С</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/crm/moysklad/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/crm/moysklad.svg" width="96" alt="МойСклад"><br><sub>МойСклад</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/crm/bitrix24/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/crm/bitrix24.svg" width="96" alt="Bitrix24"><br><sub>Bitrix24</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/crm/moysklad/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/crm/moysklad.svg" width="96" alt="МойСклад"><br><sub>МойСклад</sub></a></td>
 </tr>
 </table>
 
@@ -373,8 +373,8 @@ The first 12 logos of each category · Первые 12 логотипов каж
 <tr>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/education/yandexpracticum/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/education/yandexpracticum.svg" width="96" alt="Яндекс Практикум"><br><sub>Яндекс Практикум</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/education/skillbox/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/education/skillbox.svg" width="96" alt="Skillbox"><br><sub>Skillbox</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/education/geekbrains/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/education/geekbrains.svg" width="96" alt="GeekBrains"><br><sub>GeekBrains</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/education/litres/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/education/litres.svg" width="96" alt="Литрес"><br><sub>Литрес</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/education/geekbrains/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/education/geekbrains.svg" width="96" alt="GeekBrains"><br><sub>GeekBrains</sub></a></td>
 </tr>
 </table>
 
@@ -386,14 +386,14 @@ The first 12 logos of each category · Первые 12 логотипов каж
 <table>
 <tr>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/b2b/rosatom/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/b2b/rosatom.svg" width="96" alt="Росатом"><br><sub>Росатом</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/b2b/rushydro/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/b2b/rushydro.svg" width="96" alt="РусГидро"><br><sub>РусГидро</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/b2b/severstal/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/b2b/severstal.svg" width="96" alt="Северсталь"><br><sub>Северсталь</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/b2b/transneft/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/b2b/transneft.svg" width="96" alt="Транснефть"><br><sub>Транснефть</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/b2b/luxoft/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/b2b/luxoft.svg" width="96" alt="Luxoft"><br><sub>Luxoft</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/b2b/rushydro/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/b2b/rushydro.svg" width="96" alt="РусГидро"><br><sub>РусГидро</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/b2b/skolkovo/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/b2b/skolkovo.svg" width="96" alt="Сколково"><br><sub>Сколково</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/b2b/expocentre/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/b2b/expocentre.svg" width="96" alt="Экспоцентр"><br><sub>Экспоцентр</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/b2b/luxoft/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/b2b/luxoft.svg" width="96" alt="Luxoft"><br><sub>Luxoft</sub></a></td>
 </tr>
 <tr>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/b2b/severstal/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/b2b/severstal.svg" width="96" alt="Северсталь"><br><sub>Северсталь</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/b2b/expocentre/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/b2b/expocentre.svg" width="96" alt="Экспоцентр"><br><sub>Экспоцентр</sub></a></td>
 </tr>
 </table>
 
@@ -405,10 +405,10 @@ The first 12 logos of each category · Первые 12 логотипов каж
 <table>
 <tr>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/travel/aviasales/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/travel/aviasales.svg" width="96" alt="Aviasales"><br><sub>Aviasales</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/travel/rzd/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/travel/rzd.svg" width="96" alt="РЖД"><br><sub>РЖД</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/travel/tutu/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/travel/tutu.svg" width="96" alt="Tutu"><br><sub>Tutu</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/travel/uralairlines/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/travel/uralairlines.svg" width="96" alt="Уральские авиалинии"><br><sub>Уральские авиалинии</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/travel/izhavia/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/travel/izhavia.svg" width="96" alt="Ижавиа"><br><sub>Ижавиа</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/travel/tutu/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/travel/tutu.svg" width="96" alt="Tutu"><br><sub>Tutu</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/travel/rzd/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/travel/rzd.svg" width="96" alt="РЖД"><br><sub>РЖД</sub></a></td>
 </tr>
 </table>
 
@@ -419,9 +419,9 @@ The first 12 logos of each category · Первые 12 логотипов каж
 
 <table>
 <tr>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/cloud/mailcloud/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/cloud/mailcloud.svg" width="96" alt="Облако Mail"><br><sub>Облако Mail</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/cloud/yandexcloud/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/cloud/yandexcloud.svg" width="96" alt="Яндекс Облако"><br><sub>Яндекс Облако</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/cloud/regrucloud/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/cloud/regrucloud.svg" width="96" alt="Рег Облако"><br><sub>Рег Облако</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/cloud/mailcloud/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/cloud/mailcloud.svg" width="96" alt="Облако Mail"><br><sub>Облако Mail</sub></a></td>
 </tr>
 </table>
 
@@ -432,12 +432,12 @@ The first 12 logos of each category · Первые 12 логотипов каж
 
 <table>
 <tr>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/domrf/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/developers/domrf.svg" width="96" alt="ДОМ.РФ"><br><sub>ДОМ.РФ</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/brusnika/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/developers/brusnika.svg" width="96" alt="Брусника"><br><sub>Брусника</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/glorax/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/developers/glorax.svg" width="96" alt="GloraX"><br><sub>GloraX</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/donstroy/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/developers/donstroy.svg" width="96" alt="Донстрой"><br><sub>Донстрой</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/cian/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/developers/cian.svg" width="96" alt="ЦИАН"><br><sub>ЦИАН</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/yandexrealty/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/developers/yandexrealty.svg" width="96" alt="Яндекс Недвижимость"><br><sub>Яндекс Недвижимость</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/domrf/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/developers/domrf.svg" width="96" alt="ДОМ.РФ"><br><sub>ДОМ.РФ</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/brusnika/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/developers/brusnika.svg" width="96" alt="Брусника"><br><sub>Брусника</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/donstroy/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/developers/donstroy.svg" width="96" alt="Донстрой"><br><sub>Донстрой</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/developers/glorax/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/developers/glorax.svg" width="96" alt="GloraX"><br><sub>GloraX</sub></a></td>
 </tr>
 </table>
 
@@ -448,10 +448,10 @@ The first 12 logos of each category · Первые 12 логотипов каж
 
 <table>
 <tr>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/telecom/kaspersky/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/telecom/kaspersky.svg" width="96" alt="Kaspersky"><br><sub>Kaspersky</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/telecom/beeline/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/telecom/beeline.svg" width="96" alt="Билайн"><br><sub>Билайн</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/telecom/megafon/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/telecom/megafon.svg" width="96" alt="МегаФон"><br><sub>МегаФон</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/telecom/yota/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/telecom/yota.svg" width="96" alt="Yota"><br><sub>Yota</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/telecom/kaspersky/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/telecom/kaspersky.svg" width="96" alt="Kaspersky"><br><sub>Kaspersky</sub></a></td>
 </tr>
 </table>
 
@@ -476,10 +476,10 @@ The first 12 logos of each category · Первые 12 логотипов каж
 <table>
 <tr>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/insurance/alfa/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/insurance/alfa.svg" width="96" alt="Альфа Страхование"><br><sub>Альфа Страхование</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/insurance/sogaz/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/insurance/sogaz.svg" width="96" alt="Согаз"><br><sub>Согаз</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/insurance/ingosstrakh/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/insurance/ingosstrakh.svg" width="96" alt="Ингосстрах"><br><sub>Ингосстрах</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/insurance/sravni/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/insurance/sravni.svg" width="96" alt="Сравни"><br><sub>Сравни</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/insurance/tinsurance/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/insurance/tinsurance.svg" width="96" alt="Т-Страхование"><br><sub>Т-Страхование</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/insurance/sogaz/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/insurance/sogaz.svg" width="96" alt="Согаз"><br><sub>Согаз</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/insurance/sravni/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/insurance/sravni.svg" width="96" alt="Сравни"><br><sub>Сравни</sub></a></td>
 </tr>
 </table>
 
@@ -501,9 +501,9 @@ The first 12 logos of each category · Первые 12 логотипов каж
 
 <table>
 <tr>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/gasstation/rosneft/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/gas-stations/rosneft.svg" width="96" alt="Роснефть"><br><sub>Роснефть</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/gasstation/gazprom/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/gas-stations/gazprom.svg" width="96" alt="Газпром"><br><sub>Газпром</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/gasstation/lukoil/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/gas-stations/lukoil.svg" width="96" alt="ЛУКОЙЛ"><br><sub>ЛУКОЙЛ</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/gasstation/rosneft/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/gas-stations/rosneft.svg" width="96" alt="Роснефть"><br><sub>Роснефть</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/gasstation/tatneft/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/gas-stations/tatneft.svg" width="96" alt="Татнефть"><br><sub>Татнефть</sub></a></td>
 </tr>
 </table>
