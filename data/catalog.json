@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "https://trace-logos.ru/logos.json",
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "categories": [
     {
       "slug": "market",
@@ -418,7 +418,7 @@
       "categorySlug": "market",
       "categoryName": "Маркетплейсы и ритейл",
       "url": "https://trace-logos.ru/logos/market/detmir/",
-      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/detskiy-mir.svg"
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/detskiy-mir-full.svg"
     },
     {
       "id": "market/megamarket",
@@ -1975,7 +1975,7 @@
       "categorySlug": "market",
       "categoryName": "Маркетплейсы и ритейл",
       "url": "https://trace-logos.ru/logos/market/trial-sport/",
-      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/trial-sport-full.svg"
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/trial-sport-mark.svg"
     },
     {
       "id": "market/epldiamond",
@@ -3289,8 +3289,8 @@
     },
     {
       "id": "pay/mir",
-      "name": "Мир Pay",
-      "name_en": "Mir Pay",
+      "name": "Мир",
+      "name_en": "Mir",
       "categorySlug": "pay",
       "categoryName": "Платежи и карты",
       "url": "https://trace-logos.ru/logos/pay/mir/",
@@ -3637,7 +3637,7 @@
       "categorySlug": "pay",
       "categoryName": "Платежи и карты",
       "url": "https://trace-logos.ru/logos/pay/paykeeper/",
-      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/paykeeper.svg"
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/paykeeper-current.svg"
     },
     {
       "id": "pay/paymaster",
@@ -9727,12 +9727,21 @@
     },
     {
       "id": "education/sstu",
-      "name": "СамГТУ",
-      "name_en": "Samara State Technical University",
+      "name": "СГТУ",
+      "name_en": "Saratov State Technical University",
       "categorySlug": "education",
       "categoryName": "Образование",
       "url": "https://trace-logos.ru/logos/education/sstu/",
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/sstu.svg"
+    },
+    {
+      "id": "education/samgtu",
+      "name": "СамГТУ",
+      "name_en": "Samara State Technical University",
+      "categorySlug": "education",
+      "categoryName": "Образование",
+      "url": "https://trace-logos.ru/logos/education/samgtu/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/samgtu-full.svg"
     },
     {
       "id": "education/sambo70",
@@ -13472,6 +13481,14 @@
       "categoryName": "Путешествия",
       "url": "https://trace-logos.ru/logos/travel/ahotel/",
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/ahotel.svg"
+    },
+    {
+      "id": "travel/azimuthhotels",
+      "name": "AZIMUT Hotels",
+      "categorySlug": "travel",
+      "categoryName": "Путешествия",
+      "url": "https://trace-logos.ru/logos/travel/azimuthhotels/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/azimuthotels-full.svg"
     },
     {
       "id": "travel/marins",

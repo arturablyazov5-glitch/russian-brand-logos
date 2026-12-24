@@ -68,7 +68,7 @@ The rights holder is named only when confirmed by an open source; otherwise see 
 | Ренессанс | `bank/renaissance` | [Правообладатель: см. сайт бренда](https://trace-logos.ru/logos/bank/renaissance/?utm_source=github&utm_medium=repository&utm_campaign=russian-brand-logos) |
 | Локо Банк | `bank/loko` | [Правообладатель: см. сайт бренда](https://trace-logos.ru/logos/bank/loko/?utm_source=github&utm_medium=repository&utm_campaign=russian-brand-logos) |
 | СБП | `pay/sbp` | [Правообладатель: см. сайт бренда](https://trace-logos.ru/logos/pay/sbp/?utm_source=github&utm_medium=repository&utm_campaign=russian-brand-logos) |
-| Мир Pay | `pay/mir` | [Правообладатель: см. сайт бренда](https://trace-logos.ru/logos/pay/mir/?utm_source=github&utm_medium=repository&utm_campaign=russian-brand-logos) |
+| Мир | `pay/mir` | [Правообладатель: см. сайт бренда](https://trace-logos.ru/logos/pay/mir/?utm_source=github&utm_medium=repository&utm_campaign=russian-brand-logos) |
 | ЮMoney | `pay/yumoney` | [Правообладатель: см. сайт бренда](https://trace-logos.ru/logos/pay/yumoney/?utm_source=github&utm_medium=repository&utm_campaign=russian-brand-logos) |
 | ЮКасса | `pay/yukassa` | [Правообладатель: см. сайт бренда](https://trace-logos.ru/logos/pay/yukassa/?utm_source=github&utm_medium=repository&utm_campaign=russian-brand-logos) |
 | QIWI | `pay/qiwi` | [Правообладатель: см. сайт бренда](https://trace-logos.ru/logos/pay/qiwi/?utm_source=github&utm_medium=repository&utm_campaign=russian-brand-logos) |

@@ -20,7 +20,7 @@ Files live at `logos/<category>/<slug>.svg`; the path matches the brand's catalo
 
 ### What the full catalog has
 
-The [catalog](https://trace-logos.ru/logos/?utm_source=github&utm_medium=repository&utm_campaign=russian-brand-logos) has 2159 logos in 45 categories, including international brands. On top of the SVG files kept here it offers:
+The [catalog](https://trace-logos.ru/logos/?utm_source=github&utm_medium=repository&utm_campaign=russian-brand-logos) has 2161 logos in 45 categories, including international brands. On top of the SVG files kept here it offers:
 
 - PNG files alongside SVG;
 - logo variants: horizontal lockups, English lettering, earlier versions;
@@ -74,7 +74,7 @@ This is an independent library, not affiliated with or endorsed by the brand own
 
 ### Что есть в полном каталоге
 
-В [каталоге](https://trace-logos.ru/logos/?utm_source=github&utm_medium=repository&utm_campaign=russian-brand-logos) 2159 логотипов в 45 категориях, включая международные бренды. Помимо SVG, которые лежат здесь, там есть:
+В [каталоге](https://trace-logos.ru/logos/?utm_source=github&utm_medium=repository&utm_campaign=russian-brand-logos) 2161 логотип в 45 категориях, включая международные бренды. Помимо SVG, которые лежат здесь, там есть:
 
 - PNG‑файлы рядом с SVG;
 - варианты логотипа: горизонтальные, с латиницей, прежние версии;
@@ -193,7 +193,7 @@ The first 12 logos of each category · Первые 12 логотипов каж
 <table>
 <tr>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/sbp/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/pay/sbp.svg" width="96" alt="СБП"><br><sub>СБП</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/mir/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/pay/mir.svg" width="96" alt="Мир Pay"><br><sub>Мир Pay</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/mir/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/pay/mir.svg" width="96" alt="Мир"><br><sub>Мир</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/yumoney/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/pay/yumoney.svg" width="96" alt="ЮMoney"><br><sub>ЮMoney</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/yukassa/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/pay/yukassa.svg" width="96" alt="ЮКасса"><br><sub>ЮКасса</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/qiwi/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="previews/pay/qiwi.svg" width="96" alt="QIWI"><br><sub>QIWI</sub></a></td>

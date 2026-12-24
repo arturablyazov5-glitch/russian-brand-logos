@@ -7,7 +7,7 @@
 <table>
 <tr>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/sbp/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/pay/sbp.svg" width="96" alt="СБП"><br><sub>СБП</sub></a></td>
-<td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/mir/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/pay/mir.svg" width="96" alt="Мир Pay"><br><sub>Мир Pay</sub></a></td>
+<td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/mir/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/pay/mir.svg" width="96" alt="Мир"><br><sub>Мир</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/yumoney/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/pay/yumoney.svg" width="96" alt="ЮMoney"><br><sub>ЮMoney</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/yukassa/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/pay/yukassa.svg" width="96" alt="ЮКасса"><br><sub>ЮКасса</sub></a></td>
 <td align="center" width="120"><a href="https://trace-logos.ru/logos/pay/qiwi/?utm_source=github&amp;utm_medium=repository&amp;utm_campaign=russian-brand-logos"><img src="../../previews/pay/qiwi.svg" width="96" alt="QIWI"><br><sub>QIWI</sub></a></td>
