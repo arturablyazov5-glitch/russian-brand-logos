@@ -4836,6 +4836,15 @@
       "svgUrl": "https://trace-logos.ru/assets/logos/svgs/yandex-maps.svg"
     },
     {
+      "id": "map/yandexnavigator",
+      "name": "Яндекс Навигатор",
+      "name_en": "Yandex Navigator",
+      "categorySlug": "map",
+      "categoryName": "Карты и навигация",
+      "url": "https://trace-logos.ru/logos/map/yandexnavigator/",
+      "svgUrl": "https://trace-logos.ru/assets/logos/svgs/yandex-navigator.svg"
+    },
+    {
       "id": "map/google",
       "name": "Google Maps",
       "categorySlug": "map",
